@@ -1,0 +1,33 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #611717;
+  color: #fff;
+  text-align: center;
+}
+header {
+  display:flex;
+  align-items:center;
+  gap:15px;
+  background-color: #000000;
+  padding: 16px;
+}
+.logo { width:80px; height:80px; border-radius:8px; object-fit:cover; }
+.title h1, .title p { margin: 0; text-align: left; }
+.title h1 { color:#ff0000; }
+.title p { color:#ffffff; font-size:14px; }
+.contacts, .stats, .players { padding: 18px; margin: 12px auto; max-width: 900px; }
+.stat-box { display:flex; justify-content:center; gap:30px; }
+.stat { background:#161616; padding:12px; border-radius:8px; width:140px; }
+.stat h3 { font-size:28px; color:#f51818; margin:0; }
+.players-list { display:flex; flex-wrap:wrap; justify-content:center; gap:16px; }
+.player-card { background:#161616; padding:12px; border-radius:8px; width:170px; text-align:left; }
+.player-card h3 { color:#f51818; margin:0 0 6px 0; }
+.player-card p { margin:2px 0; color:#ddd; font-size:13px; }
+footer { background:#111; padding:10px; margin-top:16px; }
+@media(max-width:600px) {
+  .stat-box { flex-direction:column; gap:12px; }
+  header { flex-direction:column; text-align:center; }
+  .title h1, .title p { text-align:center; }
+}
